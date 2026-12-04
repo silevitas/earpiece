@@ -1,9 +1,5 @@
-<<<<<<< HEAD
-# earpiece
-See what your Mac bleeps
-=======
 # Earpiece
-## Log the sounds your Mac makes.
+## See what your Mac bleeps
 
 The premise is very simple: I kept hearing notification sounds from my Mac as I worked, and couldn't figure out what was making those sounds (it was Xcode building in the background). 
 
@@ -37,5 +33,4 @@ Notification sounds will be triggered by "Notification Center" and it won't be c
 
 ### License
 
-MIT License 
->>>>>>> d84567d (Initial commit)
+MIT, see [LICENSE](LICENSE).
